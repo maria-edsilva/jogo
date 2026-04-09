@@ -1,0 +1,14 @@
+body {
+   padding: 15vh;
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: rgb(255, 250, 202);
+  
+}
+
+#board {
+    
+    background-image: url("./fundo2.jpg");
+}
+
+
